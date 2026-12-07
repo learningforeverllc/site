@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sproutle: Step Pet · a little pet that grows when you walk</title>
+<meta name="description" content="Sproutle is a pixel pet for iPhone. Your steps feed it, your sleep gives it energy, and your friends can see how it's doing. Free beta, by invite.">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root { --cream:#fff4de; --paper:#fffaf0; --ink:#1b1f1c; --muted:#3a423c; --green:#2e7d4f; --line:#eadfc6; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--cream); color:var(--ink); font:500 18px/1.55 Nunito,system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+  img { display:block; max-width:100%; height:auto; }
+  .px { image-rendering:pixelated; }
+  a { color:var(--green); }
+  a:focus-visible, .btn:focus-visible { outline:3px solid var(--ink); outline-offset:3px; border-radius:8px; }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
+
+  nav { display:flex; justify-content:space-between; align-items:center; padding:24px 0; }
+  .brand { display:flex; align-items:center; gap:12px; font:900 24px Nunito; color:var(--green); text-decoration:none; }
+  .brand img { width:40px; height:40px; border-radius:10px; }
+  nav .links a { font-weight:700; text-decoration:none; padding:12px 8px; }
+
+  .hero { display:grid; grid-template-columns:1fr 300px; gap:64px; align-items:center; padding:32px 0 80px; }
+  h1 { font:900 clamp(40px,6vw,64px)/1.06 Nunito; letter-spacing:-.01em; }
+  .lede { font-size:20px; color:var(--muted); margin-top:24px; max-width:32em; }
+  .btn { display:inline-block; margin-top:32px; background:var(--green); color:#fff; font:800 20px Nunito; padding:16px 32px; min-height:56px; border-radius:999px; text-decoration:none; transition:transform .15s ease-out; }
+  .btn:hover { transform:translateY(-1px); }
+  .note { font-size:16px; color:var(--muted); margin-top:16px; }
+
+  section { padding:80px 0; border-top:1px solid var(--line); }
+  h2 { font:900 clamp(32px,4vw,40px)/1.1 Nunito; max-width:18em; }
+  .sub { color:var(--muted); margin-top:16px; max-width:40em; }
+
+  .three { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:40px; }
+  .card { background:var(--paper); border-radius:24px; padding:32px; }
+  .card h3 { font:900 24px/1.2 Nunito; }
+  .card p { color:var(--muted); margin-top:8px; }
+
+  .stages { display:flex; justify-content:center; align-items:flex-end; gap:56px; margin-top:48px; }
+  .stage { display:flex; flex-direction:column; align-items:center; }
+  .stage span { font:800 20px Nunito; margin-top:16px; }
+
+  .split { display:grid; grid-template-columns:300px 1fr; gap:64px; align-items:center; }
+  .phone { width:300px; filter:drop-shadow(0 16px 32px rgba(27,31,28,.12)); }
+
+  .private ul { list-style:none; margin-top:32px; display:grid; gap:16px; }
+  .private li { background:var(--paper); border-radius:16px; padding:16px 24px; font-weight:700; }
+
+  .end { text-align:center; }
+  .end h2 { margin:0 auto; }
+  footer { padding:40px 0 56px; font-size:16px; color:var(--muted); display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; border-top:1px solid var(--line); }
+
+  @media (max-width:760px) {
+    .hero, .split { grid-template-columns:1fr; gap:40px; }
+    .hero .phone, .split .phone { margin:0 auto; width:260px; }
+    .split .phone { order:2; }
+    .three { grid-template-columns:1fr; }
+    .stages { gap:24px; }
+    .stage:nth-child(1) img { width:72px; } .stage:nth-child(2) img { width:110px; } .stage:nth-child(3) img { width:121px; }
+    section { padding:56px 0; }
+  }
+  @media (prefers-reduced-motion:reduce) { .btn { transition:none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="brand" href="./"><img src="img/icon.png" alt="">Sproutle</a>
+    <div class="links"><a href="../privacy/">Privacy</a></div>
+  </nav>
+
+  <header class="hero">
+    <div>
+      <h1>A little pet that grows when you walk.</h1>
+      <p class="lede">Your steps feed it. Your sleep gives it energy. Your friends can see how it's doing. No ads, no tracking.</p>
+      <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdM6Ct1JQsx4E79-KRT9yG4K3-GbGNiTbG1VoCnDHe9S3pznw/viewform">Request an invite</a>
+      <p class="note">Free iPhone beta. We'll email you a TestFlight invite.<br>Your email is used for nothing else.</p>
+    </div>
+    <img class="phone" src="img/phone-pet.png" width="620" height="1309" alt="Sproutle on iPhone: Pip, a green pixel pet in a gingerbread hat, with its steps for today.">
+  </header>
+
+  <section>
+    <h2>It runs on the day you already had.</h2>
+    <div class="three">
+      <div class="card"><h3>Walk</h3><p>Steps from Apple Health turn into food. Open the app and feed it.</p></div>
+      <div class="card"><h3>Sleep</h3><p>A good night refills its energy by morning.</p></div>
+      <div class="card"><h3>Friends</h3><p>Add friends with a code and see their pets. Send a nudge or a gift.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Walk a little more, and it grows.</h2>
+    <p class="sub">Your average steps over the week set its stage, and each stage has its own look.</p>
+    <div class="stages">
+      <div class="stage"><img class="px" src="img/cozy.png" width="103" height="123" alt="Cozy stage: a small sprout"><span>Cozy</span></div>
+      <div class="stage"><img class="px" src="img/lively.png" width="157" height="200" alt="Lively stage: a bigger sprout with a bud"><span>Lively</span></div>
+      <div class="stage"><img class="px" src="img/sporty.png" width="173" height="232" alt="Sporty stage: the biggest sprout, in flower"><span>Sporty</span></div>
+    </div>
+  </section>
+
+  <section class="split">
+    <img class="phone" src="img/phone-shop.png" width="620" height="1309" alt="The Sproutle shop, showing today's item: a gingerbread roof hat.">
+    <div>
+      <h2>Something new in the shop every day.</h2>
+      <p class="sub">Your steps earn petals. Spend them on hats, rooms and little friends for your pet. Seasonal sets arrive for the holidays.</p>
+    </div>
+  </section>
+
+  <section class="private">
+    <h2>Private by design.</h2>
+    <ul>
+      <li>No ads, no tracking, nothing sold.</li>
+      <li>Sleep stays on your phone.</li>
+      <li>Delete your account any time in Settings.</li>
+    </ul>
+    <p class="sub"><a href="../privacy/">Read the privacy policy</a></p>
+  </section>
+
+  <section class="end">
+    <h2>Want to raise one?</h2>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdM6Ct1JQsx4E79-KRT9yG4K3-GbGNiTbG1VoCnDHe9S3pznw/viewform">Request an invite</a>
+    <p class="note">iPhone only for now.</p>
+  </section>
+
+  <footer>
+    <span>© 2026 <a href="../">Learning Forever LLC</a></span>
+    <a href="../privacy/">Privacy</a>
+  </footer>
+</div>
+</body>
+</html>
