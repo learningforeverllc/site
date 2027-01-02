@@ -11,9 +11,11 @@ h2{font:900 23px/1.15 Grandstander,sans-serif;margin:34px 0 6px}
 p+p{margin-top:12px}.lead{font-size:20px;margin:16px 0 28px}
 a{color:#8f330c;text-underline-offset:3px}:focus-visible{outline:3px solid #12333a;outline-offset:3px}
 .shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}.shots img{width:100%;height:auto;border-radius:14px;display:block}
+.promo{display:block;width:100%;height:auto;border-radius:14px;margin:0 0 20px;background:#0e3b44}.promo.tall{display:none}
 ul{margin:6px 0 12px;padding-left:22px}
 li+li{margin-top:4px}
 .soon{font-weight:800;margin:-8px 0 28px}
 footer{margin-top:40px;padding-top:8px;padding-bottom:28px;font-size:15px;display:flex;gap:0 20px;flex-wrap:wrap}
 footer a{min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:600px){.shots{display:flex;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:20px;margin:8px -20px 0;padding:0 20px 12px}.shots img{width:240px;flex:none;scroll-snap-align:start}}
+@media(max-width:600px){.promo.wide{display:none}.promo.tall{display:block;width:min(100%,360px);margin-inline:auto}}
